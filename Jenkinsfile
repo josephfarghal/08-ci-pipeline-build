@@ -6,7 +6,11 @@
 
 pipeline {
     agent any
-
+    
+    tools {
+        // Installs Maven 3.9.2 and makes it available in the build environment.
+        jdk 'JDK21'
+    }
     environment {
         IMAGE_NAME = "team-skeleton"
     }
